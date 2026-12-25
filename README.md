@@ -1,10 +1,10 @@
 # Secteur d’entraînement
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 FPS solo d'entraînement, en 3D dans le navigateur. Un centre de tir en béton et acier : un stand de 120 m, deux halls de combat, une tour de parcours au-dessus du vide. Les adversaires et les cibles sont des robots humanoïdes d'exercice (aucune cible humaine). Jeu original.
 
-Lancer : servir `public/web/` (`npx --yes http-server . -p 5180 -c-1 -o`, entrée `site` de `.claude/launch.json`) puis ouvrir http://localhost:5180/loisirs/secteur-entrainement/.
+Lancer : servir `public/web/` (`python -m http.server 8000`, ou entrée `site` de `.claude/launch.json`, port 5180) puis ouvrir http://localhost:8000/loisirs/secteur-entrainement/.
 
 État : jouable, créé le 2026-12-03, **publié le 2026-12-03** : dépôt `yoannservices/secteur-entrainement`, en ligne sur https://yoannservices.github.io/secteur-entrainement/ (statut « Terminé » au hub). Renommé « Secteur d’entraînement » et déplacements refaits le 2026-12-24, republié le même jour ; dossier et dépôt renommés (avant : `tir-robots`).
 
@@ -67,7 +67,7 @@ test/logic.mjs           node test/logic.mjs
 ## Tester
 
 - `node test/logic.mjs` : saut, double saut unique, élan, pas de traversée, escalier, glissade sans arrêt, course murale (aussi depuis le sol), sauts muraux, chaque passage du parcours franchi par une suite de touches, points d'apparition, navigation reliée, rayons, armes, robots (réaction, pas de tir à travers un mur), sauvegarde.
-- Navigateur : http://localhost:5180/loisirs/secteur-entrainement/, panneau visible.
+- Navigateur : http://localhost:8000/loisirs/secteur-entrainement/, panneau visible.
 - Pas testé : prise en main réelle au clavier/souris et à la manette (menus compris), son.
 - Difficulté (test) : temps pour abattre un joueur immobile à 15 m par un robot seul, environ Recrue 11-14 s, Soldat 6-7 s, Vétéran 3 s, Élite 2 s.
 
